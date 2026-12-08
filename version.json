@@ -1,6 +1,6 @@
 {
-  "latest": "0.9.18",
-  "min": "0.9.18",
+  "latest": "0.9.29",
+  "min": "0.9.29",
   "url": "https://discord.gg/zAV4TSayGd",
-  "notes": "v0.9.18: Cada fase empieza con una entrada cinematográfica: tu personaje sale de un portal flotante y cae al suelo mientras el mundo espera (se puede saltar con Esc o el botón Atrás del mando), también en cooperativo y JcJ. Por debajo del 30 % de vida los bordes de la pantalla laten en rojo (se puede desactivar en Feedback de combate). En cooperativo los jugadores aparecen más separados. Los efectos de suelo de varias habilidades vuelven a verse en la Mazmorra Enana. El cooperativo necesita que todos tengan la v0.9.18."
+  "notes": "v0.9.29: Nuevo mapa de Supervivencia, el Campamento Goblin (Muy difícil), con un jefe nuevo: la corte del Rey Goblin, Brugnak y dos de sus tres lugartenientes, distintos en cada fase. Nuevo enemigo, el Goblin arquero, y tres guardianes con El Tripero custodiando el cofre legendario del cuartel. La fase 3 de Expedición puede tocar el Pantano o el Campamento Goblin. Los jefes rodeados por hordas muy densas ya no se libran de tus golpes, el Espejo de Mithril solo te protege a ti y hay varias correcciones de cooperativo. Una partida cooperativa ya empezada no admite jugadores nuevos. El cooperativo necesita que todos tengan la v0.9.29."
 }
